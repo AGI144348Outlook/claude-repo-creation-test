@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "service": "echo-bot-claude",
+  "version": "0.1.0",
+  "at": "2026-11-29T01:33:39.886Z",
+  "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+  "source": "https://raw.githubusercontent.com/AGI144348Outlook/Echo_Green_Future/research-discourse-registry/research-registry/contracts/CONTRACT-000.md",
+  "source_chars": 6000,
+  "usage": {
+    "prompt_tokens": 1231,
+    "completion_tokens": 169,
+    "measured": true
+  },
+  "neurons_spent": 11,
+  "budget": {
+    "day": "2026-11-29",
+    "used": 11,
+    "cap": 4500
+  },
+  "evidence": "EXECUTION-VERIFIED run; summary content is model output, unverified",
+  "summary": "Here are 5 short bullet points summarizing the main purpose and rules of this contract excerpt:\n\n* The contract is for the translation, consolidation, and integration of MCP-translatable parts across multiple repositories, with Timothy retaining final authority.\n* The main-branch audit structure involves categorizing and documenting protocols, skills, capabilities, and architectures, with each category having its own README file and audit-skills file.\n* The auditing protocol involves verifying branch rosters, inspecting source files, discovering MCP-translatable material, and reconciling coverage and discoveries.\n* The sequential protocol jobs involve scouting for contextual discoveries, consolidating matching accumulators, integrating separately authorized implementations, and updating index references.\n* Before proposed merges, a report must be created in the receiving repository recording source/target branch and commit pins, audit coverage/recency, and other relevant information."
+}
